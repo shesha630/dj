@@ -1,0 +1,19 @@
+{
+    "name":  "automation",
+    "version":  "1.0.0",
+    "description":  "",
+    "main":  "index.js",
+    "scripts":  {
+                    "test:report":  "playwright show-report tests/reports/html-report",
+                    "test:headed":  "playwright test --headed",
+                    "test":  "playwright test"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "devDependencies":  {
+                            "@playwright/test":  "^1.58.2"
+                        }
+}

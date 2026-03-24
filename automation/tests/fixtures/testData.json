@@ -1,0 +1,18 @@
+{
+  "users": {
+    "customer": { "email": "aarav@gmail.com", "password": "password123" },
+    "admin": { "email": "admin@beatbook.com", "password": "password123" }
+  },
+  "booking": {
+    "eventType": "party",
+    "eventDate": "2026-06-20",
+    "startTime": "18:00",
+    "endTime": "21:00",
+    "venue": "Skyline Banquet",
+    "notes": "Automation booking"
+  },
+  "payment": {
+    "advanceAmount": 10000,
+    "fullAmount": 30000
+  }
+}

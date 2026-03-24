@@ -1,0 +1,100 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0b1022 0%, #1e293b 100%);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(15, 23, 42, 0.9);
+  position: sticky;
+  top: 0;
+}
+
+.navbar nav a,
+.brand,
+.welcome {
+  margin-right: 1rem;
+  color: #f8fafc;
+  text-decoration: none;
+}
+
+.brand { font-size: 1.5rem; font-weight: 700; }
+
+.grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card,
+.form,
+.list-item {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.form,
+.filters {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 500px;
+}
+
+.filters {
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  max-width: 100%;
+  margin: 1rem 0;
+}
+
+input, select, textarea, button {
+  padding: 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #475569;
+}
+
+.btn {
+  display: inline-block;
+  color: #e2e8f0;
+  background: #334155;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #06b6d4;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.error { color: #f87171; }
+.success { color: #4ade80; }
+
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+}
